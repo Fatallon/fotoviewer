@@ -1,0 +1,5 @@
+target/
+dist/
+*.tmp
+src/main.rs.bak
+src/main.rs.tmp
